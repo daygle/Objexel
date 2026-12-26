@@ -1114,9 +1114,9 @@ dependencies = [
 
 [[package]]
 name = "if-addrs"
-version = "0.15.0"
+version = "0.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c0a05c691e1fae256cf7013d99dad472dc52d5543322761f83ec8d47eab40d2b"
+checksum = "66e27d2dfde140aa27f47efd755d684f7149e8144084b1ccca0c09870b1fca05"
 dependencies = [
  "libc",
  "windows-sys 0.61.2",
@@ -1857,9 +1857,9 @@ dependencies = [
 
 [[package]]
 name = "oxvif"
-version = "0.18.0"
+version = "0.19.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "260b0bd636ab798d6a0b755c8074b1d5859f53e6639b8781abda7ab1c304b3c3"
+checksum = "17f7c33a192fa3a1f0cc7a9170aa70b8e0071d2ed6b3f7602f1d8df6cb795bbf"
 dependencies = [
  "async-stream",
  "async-trait",
@@ -3666,7 +3666,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.48.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
