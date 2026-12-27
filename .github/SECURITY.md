@@ -24,9 +24,9 @@ Use GitHub's private vulnerability reporting:
    native, or Proxmox), a description of the impact, and clear reproduction
    steps or a proof of concept.
 
-We aim to acknowledge a report within 3 business days and to share an initial
-assessment within 7 days, then keep you updated while we investigate and
-coordinate a fix and disclosure timeline with you.
+This is a small project, so there is no guaranteed response time. We will keep
+you updated while we investigate, and coordinate a fix and disclosure timeline
+with you.
 
 ## Scope
 
